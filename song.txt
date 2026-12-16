@@ -1,2 +1,1 @@
-﻿Line 1 of the song
-Line 2 of the song
+﻿Get-Clipboard | Out-File -FilePath song.txt -Encoding utf8
